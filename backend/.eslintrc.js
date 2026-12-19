@@ -1,20 +1,11 @@
 module.exports = {
   parser: '@typescript-eslint/parser',
-  endOfLine: 'auto',
   parserOptions: {
     project: 'tsconfig.json',
+    tsconfigRootDir: __dirname,
     sourceType: 'module',
   },
   plugins: ['@typescript-eslint/eslint-plugin'],
- 
-  rules: {
-    "prettier/prettier": ["error",{ "endOfLine": "auto" }],
-    "arrow-body-style": "off",
-    "prefer-arrow-callback": "off",
-    "endOfLine": 'auto'
-    
-  },
- 
   extends: [
     'plugin:@typescript-eslint/recommended',
     'plugin:prettier/recommended',
@@ -26,6 +17,7 @@ module.exports = {
   },
   ignorePatterns: ['.eslintrc.js'],
   rules: {
+    'prettier/prettier': ['error', { endOfLine: 'auto' }],
     '@typescript-eslint/interface-name-prefix': 'off',
     '@typescript-eslint/explicit-function-return-type': 'off',
     '@typescript-eslint/explicit-module-boundary-types': 'off',
