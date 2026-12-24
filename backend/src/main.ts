@@ -27,7 +27,7 @@ async function bootstrap() {
   );
 
   const config = new DocumentBuilder()
-    .setTitle('Perago Information Systems')
+    .setTitle('Hierarchy Management System')
     .setDescription('Organization Structure Management API')
     .setVersion('1.0')
     .addTag('positions')

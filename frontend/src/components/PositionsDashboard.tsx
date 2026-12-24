@@ -120,7 +120,7 @@ export function PositionsDashboard() {
   );
 
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50">
+    <div className="flex min-h-screen flex-col bg-slate-50 lg:h-screen lg:overflow-hidden">
       <OrgHeader
         totalPositions={totalPositions}
         searchQuery={searchQuery}
@@ -133,7 +133,7 @@ export function PositionsDashboard() {
         hasBranches={branchIds.length > 0}
       />
 
-      <main className="mx-auto flex w-full max-w-[1440px] flex-1 flex-col gap-5 px-4 py-5 sm:px-6 lg:flex-row lg:items-stretch">
+      <main className="mx-auto flex w-full max-w-[1440px] flex-1 flex-col gap-5 px-4 py-5 sm:px-6 lg:min-h-0 lg:flex-row lg:items-start lg:overflow-hidden">
         <OrgTreeChart
           tree={tree}
           loading={loadingTree}

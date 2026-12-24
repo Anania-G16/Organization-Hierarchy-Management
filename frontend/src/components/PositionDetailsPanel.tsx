@@ -44,8 +44,8 @@ export function PositionDetailsPanel({
   onDelete,
 }: PositionDetailsPanelProps) {
   return (
-    <aside className="flex w-full shrink-0 flex-col rounded-xl border border-slate-200 bg-white shadow-sm lg:w-[360px] xl:w-[390px]">
-      <div className="border-b border-slate-100 px-5 py-3.5">
+    <aside className="flex w-full shrink-0 flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm lg:max-h-full lg:w-[360px] xl:w-[390px]">
+      <div className="shrink-0 border-b border-slate-100 px-5 py-3.5">
         <h2 className="text-sm font-semibold text-slate-800">
           Position Details
         </h2>
@@ -59,7 +59,7 @@ export function PositionDetailsPanel({
           <Skeleton height={80} />
         </div>
       ) : !detail ? (
-        <div className="flex flex-1 flex-col items-center justify-center p-8 text-center">
+        <div className="flex flex-col items-center justify-center p-8 text-center">
           <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-full bg-slate-100 text-slate-400">
             <UserCheck size={20} />
           </div>
@@ -71,7 +71,7 @@ export function PositionDetailsPanel({
           </p>
         </div>
       ) : (
-        <div className="flex flex-1 flex-col justify-between p-5">
+        <div className="subtle-scrollbar flex min-h-0 flex-col justify-between overflow-y-auto overscroll-contain p-5">
           <div className="space-y-5">
             {/* Title & Actions */}
             <div className="flex items-start justify-between gap-3">
@@ -164,7 +164,7 @@ export function PositionDetailsPanel({
                   <span>No direct child positions yet.</span>
                 </div>
               ) : (
-                <ul className="mt-1.5 max-h-48 space-y-1.5 overflow-y-auto pr-1">
+                <ul className="subtle-scrollbar mt-1.5 max-h-48 space-y-1.5 overflow-y-auto pr-1">
                   {detail.children.map((child) => (
                     <li key={child.id}>
                       <button

@@ -35,7 +35,7 @@ export function OrgHeader({
   hasBranches,
 }: OrgHeaderProps) {
   return (
-    <header className="border-b border-slate-200 bg-white">
+    <header className="shrink-0 border-b border-slate-200 bg-white">
       <div className="mx-auto flex max-w-[1440px] flex-col gap-3 px-4 py-3.5 sm:px-6 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex items-center gap-3">
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-indigo-600 text-white shadow-sm">
@@ -52,7 +52,7 @@ export function OrgHeader({
               </Badge>
             </div>
             <p className="text-xs text-slate-500">
-              Perago Information Systems — Hierarchy Management
+              Hierarcy Management System
             </p>
           </div>
         </div>
