@@ -16,8 +16,6 @@ export class PositionsModule implements OnModuleInit {
   constructor(private readonly dataSource: DataSource) {}
 
   async onModuleInit(): Promise<void> {
-    // PostgreSQL treats NULLs as distinct in standard UNIQUE("parentId") indexes,
-    // so we index a constant expression to enforce at most one root row concurrently.
     await this.dataSource.query(
       'CREATE UNIQUE INDEX IF NOT EXISTS "UQ_positions_single_root" ON "positions" ((1)) WHERE "parentId" IS NULL',
     );
