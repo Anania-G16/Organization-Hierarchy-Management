@@ -9,11 +9,19 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@hookform/resolvers": "^7.0.22",
     "@mantine/core": "^7.7.0",
     "@mantine/hooks": "^7.7.0",
+    "@mantine/notifications": "^7.17.8",
+    "@reduxjs/toolkit": "^2.16.0",
+    "axios": "^1.22.0",
+    "lucide-react": "^1.94.0",
     "next": "14.1.4",
     "react": "^18",
-    "react-dom": "^18"
+    "react-dom": "^18",
+    "react-hook-form": "^7.94.0",
+    "react-redux": "^9.3.1",
+    "yup": "^1.7.1"
   },
   "devDependencies": {
     "@types/node": "^20",
